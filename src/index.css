@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Chicago', 'Monaco', monospace, system-ui;
+    overflow: hidden;
+    height: 100vh;
+    background: linear-gradient(135deg, #87CEEB 0%, #98FB98 100%);
+  }
+}
+
+@layer components {
+  .retro-window {
+    @apply bg-gray-200 border-2 border-gray-400 rounded-lg shadow-lg;
+    border-style: outset;
+  }
+  
+  .retro-button {
+    @apply bg-gray-200 border-2 border-gray-400 px-3 py-1 text-black font-bold text-sm;
+    border-style: outset;
+    font-family: 'Chicago', monospace;
+  }
+  
+  .retro-button:hover {
+    @apply bg-gray-300;
+  }
+  
+  .retro-button:active {
+    border-style: inset;
+  }
+}
